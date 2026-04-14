@@ -1,0 +1,9 @@
+geopandas
+matplotlib
+numpy
+rasterio
+shapely
+fiona
+pyproj
+whitebox
+richdem
